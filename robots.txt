@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://whenlambovova.github.io/wlv-seo-test/sitemap.xml
+Sitemap: https://nguyenhuuhoang2511.github.io/wlv-seo-test/sitemap.xml
